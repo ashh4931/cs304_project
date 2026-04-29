@@ -1,0 +1,39 @@
+# Unity generated folders
+Temp/
+Library/
+Logs/
+Obj/
+Build/
+Builds/
+UserSettings/
+
+# Memory Captures
+MemoryCaptures/
+
+# Asset meta cache
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# Unity Cloud / crash
+sysinfo.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Rider
+.idea/
+*.sln.iml
